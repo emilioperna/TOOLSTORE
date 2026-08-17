@@ -1,10 +1,13 @@
 # TOOLSTORE — Architecture Invariants
 
-**Status:** Candidate normative source. Frozen at Phase 0 step 0.11 under the tag `architecture-v1`.
+**Status:** Candidate normative source. Intended to be frozen at Phase 0 step 0.11 under the
+`architecture-v1` tag, which does not exist yet.
 
 These are the constitutional rules of TOOLSTORE. This file is the authority. Chat transcripts,
-pasted blocks and summaries are not. Any conflict is resolved in favour of this file at the
-`architecture-v1` tag.
+pasted blocks and summaries are not. Until `architecture-v1` exists, conflicts are resolved in
+favour of this file in the canonical repository. Once created, the `architecture-v1` tag records
+the Phase 0.11 frozen baseline; any later change remains subject to the invariant-change process
+defined by this file.
 
 Scope of the set: identifiers A01 through A32, each appearing exactly once.
 
