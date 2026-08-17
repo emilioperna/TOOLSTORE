@@ -74,8 +74,8 @@ between versions while preserving standalone execution and allowing the old vers
 
 ### Test environment
 
-Windows 11 build 26100; NTFS; same-volume paths; **non-Administrator**; Developer Mode off; Defender
-real-time protection enabled.
+Tested 2026-08-17. Windows 11 build 26100; NTFS; same-volume paths; **non-Administrator**; Developer
+Mode off; Defender real-time protection enabled.
 
 ### Candidates compared
 

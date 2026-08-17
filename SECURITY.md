@@ -65,8 +65,8 @@ Please redact personal file paths and private data from logs before attaching th
 
 ## What to expect
 
-TOOLSTORE is maintained by a single maintainer as an unfunded open-source project. The following
-are intentions, not contractual guarantees:
+TOOLSTORE is maintained by a single maintainer. The following are intentions, not contractual
+guarantees:
 
 - acknowledgement of your report, normally within a few days;
 - an assessment of validity and severity after triage;

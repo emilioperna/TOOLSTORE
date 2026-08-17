@@ -93,13 +93,13 @@ v1.
 
 | Platform | Tier | Status |
 |---|---|---|
-| Windows | 1 | Primary development and release target |
-| Linux | 2 | Supported by architecture and CI |
-| macOS | 3 | Supported by the protocol and package specification. A signed and notarized public release is conditional on Apple Developer Program availability — see [CODE_SIGNING_POLICY.md](CODE_SIGNING_POLICY.md). |
+| Windows | 1 | Primary development and release target. No release exists yet. |
+| Linux | 2 | Architectural support target. CI support is planned, not operational today. |
+| macOS | 3 | In scope for the planned protocol and package architecture; the package specification is not written yet. A signed and notarized public release remains conditional on the required Apple prerequisites — see [CODE_SIGNING_POLICY.md](CODE_SIGNING_POLICY.md). |
 
-macOS remains part of the protocol and package architecture regardless of tier. Tier reflects
-release readiness, not architectural exclusion, and macOS constraints must not distort the protocol
-or block Windows and Linux work.
+macOS remains part of the planned protocol and package architecture regardless of tier. Tier
+reflects release readiness, not architectural exclusion, and macOS constraints must not distort the
+protocol or block Windows and Linux work.
 
 ## Non-goals
 
@@ -123,6 +123,9 @@ understood as a decision rather than an omission.
 
 ## Governing documents
 
-The architectural rules that constrain all of the above are frozen in
-[INVARIANTS.md](INVARIANTS.md), which is normative. Where this document and the invariants
-disagree, the invariants win.
+The architectural rules that constrain all of the above are recorded in
+[INVARIANTS.md](INVARIANTS.md), the current architectural authority and candidate normative source.
+Where this document and the invariants disagree, the invariants win.
+
+Phase 0.11 is intended to freeze the reviewed baseline under the `architecture-v1` tag. That tag
+does not exist yet.

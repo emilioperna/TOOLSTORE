@@ -84,6 +84,24 @@ you are willing to publish.
 There is no automated DCO check today, because there is no CI. The requirement applies regardless,
 and sign-off MUST be verified during review.
 
+### A defect in the bootstrap history
+
+The repository's initial bootstrap history, up to and including commit
+`f86d6c7cf59f4c950bf4d556eb32bb5e68ca4b67`, contains commits **without** `Signed-off-by` trailers.
+That includes a commit made after this DCO policy was already present in the repository.
+
+This is recorded plainly because concealing it would be worse than the defect:
+
+- It is a **historical process defect**. It is **not** a precedent, and **not** an ongoing exemption
+  for anyone.
+- The published bootstrap history **will not be rewritten** solely to add DCO trailers. Rewriting
+  already-published history carries its own costs, and the record above is the more honest remedy.
+- **Beginning with the audit-remediation commit that records this correction, every new commit must
+  carry a valid `Signed-off-by` trailer.**
+- Until automated enforcement exists, that trailer must be **verified manually during review**.
+
+No claim is made that the earlier commits were compliant. They were not.
+
 ## Architecture is binding
 
 [docs/INVARIANTS.md](docs/INVARIANTS.md) is the **normative** architectural source for this project,
@@ -216,10 +234,9 @@ changes wait until independent review is available.
 [MAINTAINERS.md](MAINTAINERS.md) lists who currently holds maintainer responsibilities. It is the
 complete list, and there is one maintainer today.
 
-`GOVERNANCE.md` will define roles, decision-making and the ADR process. **It is planned for this
-phase and is not yet present in the repository**; other files may reference it in anticipation.
-Until it exists, decisions rest with the Lead Maintainer, bounded by
-[docs/INVARIANTS.md](docs/INVARIANTS.md).
+[GOVERNANCE.md](GOVERNANCE.md) defines the project's roles, decision authority and the basic ADR
+workflow. It is authoritative for those processes, within the bounds set by
+[docs/INVARIANTS.md](docs/INVARIANTS.md). It is not restated here.
 
 ## What is useful right now
 

@@ -279,7 +279,10 @@ treated as illustration rather than policy until it is settled:
 - backup mechanism;
 - recovery ceremony.
 
-These belong to S1, and to `docs/KEY_MANAGEMENT.md` in Phase 0.8, as already planned.
+S1 has since evaluated the TUF approach and deliberately left the items listed above unresolved
+where they fell to later work. Final custody, threshold, expiry and recovery decisions remain owned
+by the later key-management and release work — `docs/KEY_MANAGEMENT.md` in Phase 0.8, as already
+planned. See [docs/TECHNICAL_SPIKES.md](TECHNICAL_SPIKES.md) for the S1 evidence.
 
 ### Withdrawal is not key revocation
 
@@ -327,7 +330,7 @@ This file is not an incident-response document and must not be extended into one
 
 | Document | Owns | Status |
 |---|---|---|
-| [docs/INVARIANTS.md](INVARIANTS.md) | Binding architectural constraints | Exists; normative |
+| [docs/INVARIANTS.md](INVARIANTS.md) | Binding architectural constraints | Exists; current architectural authority / candidate normative source — freeze pending Phase 0.11 |
 | [GOVERNANCE.md](../GOVERNANCE.md) | Roles, decision authority, review requirements | Exists |
 | [SECURITY.md](../SECURITY.md) | Vulnerability reporting | Exists |
 | [docs/VISION.md](VISION.md) | Scope, platform tiers | Exists |
