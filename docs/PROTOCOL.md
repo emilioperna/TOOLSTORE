@@ -6,8 +6,8 @@ This document defines the cross-cutting rules shared by every ToolStore Protocol
 version ordering, schema evolution, and the behavior required of a client that meets data it does
 not fully understand. It is subordinate to [docs/INVARIANTS.md](INVARIANTS.md); where the two
 disagree, the invariants govern. It is intended to become part of the `architecture-v1` baseline
-frozen at Phase 0.11, a tag that does not exist yet. Once frozen, a protocol-breaking change here
-requires an ADR under **A11**, and any change that would alter an invariant requires the
+frozen at Phase 0.11, a tag that does not exist yet. A protocol-breaking change requires an ADR
+under **A11** regardless of freeze status. Any change that would alter an invariant requires the
 invariant-change process.
 
 The key words **MUST**, **MUST NOT**, **SHOULD** and **MAY** are to be interpreted as described in
@@ -39,9 +39,16 @@ process and threading model, local database and cache design, on-disk layout bey
 specification requires, download and retry strategy, user interface, implementation language,
 packaging of the client itself, logging and diagnostics.
 
-The protocol MUST NOT depend on Tauri, React, SQLite, any particular filesystem behavior, any
-particular client user interface, or on TOOLSTORE Desktop. An implementation sharing no code with
-the reference implementation MUST be able to implement this document from the document alone.
+The cross-cutting identity, serialization, trust and compatibility rules defined here MUST NOT
+depend on Tauri, React, SQLite, a particular client user interface, TOOLSTORE Desktop, or arbitrary
+implementation-specific filesystem choices. An implementation sharing no code with the reference
+implementation MUST be able to implement this document from the document alone.
+
+Phase 0.4 does not define filesystem activation mechanics. Later lifecycle, package, storage and
+platform specifications may define filesystem semantics and constraints where needed, subject to
+the architectural invariants. In particular, **A23** and **A24** remain fully authoritative:
+entrypoint containment, same-volume staging and activation atomicity are not weakened by this
+independence rule.
 
 The protocol MUST NOT derive trust from GitHub. GitHub MAY serve as transport and collaboration
 infrastructure; it is never a trust authority (**A16**, **A20**), and GitHub-issued evidence is

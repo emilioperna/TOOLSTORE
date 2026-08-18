@@ -171,8 +171,9 @@ final state for stable Windows distribution.
 
 ### macOS (Tier 3)
 
-macOS is supported by the protocol and package specification and is **Tier 3** for release readiness
-([docs/VISION.md](VISION.md)). Tier reflects release readiness, not architectural exclusion.
+macOS is in scope for the planned protocol and package architecture and is **Tier 3** for release
+readiness ([docs/VISION.md](VISION.md)). The package specification is not yet written. Tier
+reflects release readiness, not architectural exclusion.
 
 **Platform requirement:** public direct distribution of signed and notarized macOS builds requires
 the appropriate Apple developer membership, a Developer ID certificate, and the notarization
